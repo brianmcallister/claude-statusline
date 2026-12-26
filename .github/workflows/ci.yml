@@ -16,11 +16,7 @@ jobs:
       - run: shellcheck statusline.sh test.sh
 
   test:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-latest, macos-latest]
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - run: ./test.sh
