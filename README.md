@@ -8,7 +8,7 @@ ship-skill · Opus 5.6 · 42%/1M · 5h 24% (resets 14:36) · 7d 81% (resets Tue 
 
 From left to right:
 
-- current directory name
+- project name: the git repository's root directory, even in a worktree or subdirectory (outside git, the current directory)
 - current model
 - context window used, and its size
 - 5-hour and 7-day subscription usage, with local reset times
